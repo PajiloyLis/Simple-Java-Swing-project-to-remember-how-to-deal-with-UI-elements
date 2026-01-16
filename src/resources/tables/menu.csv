@@ -1,0 +1,10 @@
+id,imagePath,name,price,haveAdditionalOptions,additionalOptions
+11,/resources/images/BaconCheeseQuarterPounder.png,Bacon & Cheese Quarter Puonder,6.19,true,"onion,tomatoes,cucumber"
+12,/resources/images/BaconHabanero.png,Bacon Habanero Ranch Quarter Pounder,6.89,true,"onion,tomatoes,cucumber"
+13,/resources/images/BaconClubhouse.png,Bacon Clubhouse burger,6.99,true,"onion,tomatoes,cucumber"
+14,/resources/images/CheeseBurger.png,Cheeseburger,1.79,true,"onion,tomatoes,cucumber"
+15,/resources/images/Hamburger.png,Hamburger,1.49,true,"onion,tomatoes,cucumber"
+36,/resources/images/Coke,Coke,1.00,true,"ice"
+47,/resources/images/Cappuccino.png,Cappuccino,7.19,true,"sugar,extra milk"
+48,/resources/images/Latte.png,Latte,7.19,true,"sugar,extra milk"
+59,/resources/images/Fries.png,Fries,2.39,true,false,
